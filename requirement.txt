@@ -1,0 +1,7 @@
+numpy
+tqdm
+libigl
+trimesh
+rtree
+networkx
+pandas
